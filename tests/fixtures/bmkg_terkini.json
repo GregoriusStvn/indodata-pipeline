@@ -1,0 +1,30 @@
+{
+  "Infogempa": {
+    "gempa": [
+      {
+        "Tanggal": "06 Des 2026",
+        "Jam": "13:03:18 WIB",
+        "DateTime": "2026-12-06T06:03:18+00:00",
+        "Coordinates": "-6.25,113.07",
+        "Lintang": "6.25 LS",
+        "Bujur": "113.07 BT",
+        "Magnitude": "5.1",
+        "Kedalaman": "595 km",
+        "Wilayah": "89 km TimurLaut BANGKALAN-JATIM",
+        "Potensi": "Tidak berpotensi tsunami"
+      },
+      {
+        "Tanggal": "04 Des 2026",
+        "Jam": "21:15:00 WIB",
+        "DateTime": "2026-12-04T14:15:00+00:00",
+        "Coordinates": "-8.42,115.65",
+        "Lintang": "8.42 LS",
+        "Bujur": "115.65 BT",
+        "Magnitude": "6.1",
+        "Kedalaman": "18 km",
+        "Wilayah": "14 km Tenggara KARANGASEM-BALI",
+        "Potensi": "Berpotensi tsunami untuk diteruskan pada masyarakat"
+      }
+    ]
+  }
+}

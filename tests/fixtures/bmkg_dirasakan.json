@@ -1,0 +1,30 @@
+{
+  "Infogempa": {
+    "gempa": [
+      {
+        "Tanggal": "06 Des 2026",
+        "Jam": "13:03:18 WIB",
+        "DateTime": "2026-12-06T06:03:18+00:00",
+        "Coordinates": "-6.25,113.07",
+        "Lintang": "6.25 LS",
+        "Bujur": "113.07 BT",
+        "Magnitude": "5.1",
+        "Kedalaman": "595 km",
+        "Wilayah": "Pusat gempa berada di laut 89 km timur laut Bangkalan",
+        "Dirasakan": "III Kab. Badung, II Kota Denpasar"
+      },
+      {
+        "Tanggal": "05 Des 2026",
+        "Jam": "18:50:26 WIB",
+        "DateTime": "2026-12-05T11:50:26+00:00",
+        "Coordinates": "-7.12,107.61",
+        "Lintang": "7.12 LS",
+        "Bujur": "107.61 BT",
+        "Magnitude": "4.2",
+        "Kedalaman": "10 km",
+        "Wilayah": "Pusat gempa berada di darat 22 km tenggara Kab. Bandung",
+        "Dirasakan": "IV Pangalengan, III Soreang"
+      }
+    ]
+  }
+}

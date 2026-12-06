@@ -1,0 +1,49 @@
+services:
+  postgres:
+    image: postgres:16-alpine
+    container_name: indodata-postgres
+    environment:
+      POSTGRES_USER: ${POSTGRES_USER:-indodata}
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:-indodata}
+      POSTGRES_DB: ${POSTGRES_DB:-indodata}
+    ports:
+      - "5432:5432"
+    volumes:
+      - postgres_data:/var/lib/postgresql/data
+      - ./sql/postgres/001_init_schema.sql:/docker-entrypoint-initdb.d/001_init_schema.sql:ro
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U ${POSTGRES_USER:-indodata} -d ${POSTGRES_DB:-indodata}"]
+      interval: 5s
+      timeout: 5s
+      retries: 10
+
+  pipeline:
+    build: .
+    container_name: indodata-etl
+    depends_on:
+      postgres:
+        condition: service_healthy
+    environment:
+      WAREHOUSE_BACKEND: postgres
+      DATABASE_URL: postgresql://${POSTGRES_USER:-indodata}:${POSTGRES_PASSWORD:-indodata}@postgres:5432/${POSTGRES_DB:-indodata}
+      REPORT_PATH: /app/reports/DAILY_REPORT.md
+      FX_BACKFILL_DAYS: ${FX_BACKFILL_DAYS:-30}
+    volumes:
+      - ./reports:/app/reports
+    command: ["indodata", "run", "--backfill-days", "30"]
+
+  api:
+    build: .
+    container_name: indodata-api
+    depends_on:
+      postgres:
+        condition: service_healthy
+    environment:
+      WAREHOUSE_BACKEND: postgres
+      DATABASE_URL: postgresql://${POSTGRES_USER:-indodata}:${POSTGRES_PASSWORD:-indodata}@postgres:5432/${POSTGRES_DB:-indodata}
+    ports:
+      - "8000:8000"
+    command: ["indodata", "serve", "--host", "0.0.0.0", "--port", "8000"]
+
+volumes:
+  postgres_data:
