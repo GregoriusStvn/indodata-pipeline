@@ -37,6 +37,22 @@ def create_app(
 
     StoreDep = Annotated[WarehouseStore, Depends(get_store)]
 
+    @app.get("/")
+    def root() -> dict[str, Any]:
+        return {
+            "service": "IndoData Analytics API",
+            "version": __version__,
+            "docs": "/docs",
+            "endpoints": [
+                "/health",
+                "/api/v1/runs",
+                "/api/v1/earthquakes",
+                "/api/v1/earthquakes/summary",
+                "/api/v1/fx/latest",
+                "/api/v1/fx/history/{currency}",
+            ],
+        }
+
     @app.get("/health")
     def health(store: StoreDep) -> dict[str, Any]:
         return {

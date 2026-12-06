@@ -45,6 +45,10 @@ def test_api_endpoints(tmp_path: Path) -> None:
     settings = _seed_warehouse(tmp_path)
     client = TestClient(create_app(settings=settings))
 
+    root = client.get("/")
+    assert root.status_code == 200
+    assert root.json()["docs"] == "/docs"
+
     health = client.get("/health")
     assert health.status_code == 200
     assert health.json()["counts"]["fact_earthquakes"] == 3
