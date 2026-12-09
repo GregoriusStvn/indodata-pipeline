@@ -1,17 +1,17 @@
 # IndoData Pipeline — Daily Analytics & Quality Report
 
-> Generated automatically at **2026-12-08 11:32:27 UTC** (`backend=duckdb`)
+> Generated automatically at **2026-12-09 12:14:26 UTC** (`backend=duckdb`)
 
 ## 1. Pipeline Run Summary
 
 | Metric | Value |
 | :--- | :--- |
-| **Run ID** | `run_20261208T113226Z_bf3065` |
+| **Run ID** | `run_20261209T121424Z_35738e` |
 | **Status** | `success` |
 | **Quality Gate** | `PASS` |
 | **Earthquakes Fact Rows** | `27` |
 | **FX Rate Fact Rows** | `60` |
-| **Tracked Regions** | `19` |
+| **Tracked Regions** | `21` |
 
 ## 2. Automated Data Quality Gate
 
@@ -27,28 +27,28 @@
 
 ## 3. Latest IDR Exchange Rates (with 7-Day Moving Average)
 
-Reference Date: **2026-12-07**
+Reference Date: **2026-12-08**
 
 | Currency | Name | IDR / Unit | Prev Day (IDR) | Daily Change | 7D MA (IDR) |
 | :--- | :--- | ---: | ---: | ---: | ---: |
-| `AUD` | Australian Dollar | Rp 12,112.55 | Rp 12,090.14 | +0.19% | Rp 12,171.92 |
-| `EUR` | Euro | Rp 19,964.06 | Rp 19,881.11 | +0.42% | Rp 19,994.58 |
-| `JPY` | Japanese Yen | Rp 114.53 | Rp 114.29 | +0.21% | Rp 114.71 |
-| `MYR` | Malaysian Ringgit | Rp 4,413.84 | Rp 4,395.02 | +0.43% | Rp 4,429.51 |
-| `SGD` | Singapore Dollar | Rp 14,208.18 | Rp 14,198.70 | +0.07% | Rp 14,223.30 |
-| `USD` | US Dollar | Rp 18,374.58 | Rp 18,406.71 | -0.17% | Rp 18,390.24 |
+| `AUD` | Australian Dollar | Rp 12,102.73 | Rp 12,112.55 | -0.08% | Rp 12,150.09 |
+| `EUR` | Euro | Rp 19,954.90 | Rp 19,964.06 | -0.05% | Rp 19,968.58 |
+| `JPY` | Japanese Yen | Rp 114.52 | Rp 114.53 | -0.01% | Rp 114.61 |
+| `MYR` | Malaysian Ringgit | Rp 4,441.29 | Rp 4,413.84 | +0.62% | Rp 4,427.11 |
+| `SGD` | Singapore Dollar | Rp 14,225.16 | Rp 14,208.18 | +0.12% | Rp 14,219.85 |
+| `USD` | US Dollar | Rp 18,398.59 | Rp 18,374.58 | +0.13% | Rp 18,393.14 |
 
 ## 4. Recent BMKG Earthquake Events (Top 10)
 
 | Time (UTC) | Mag | Depth (km) | Category | Region | Tsunami | Felt / MMI |
 | :--- | ---: | ---: | :--- | :--- | :--- | :--- |
+| `2026-12-09 11:07:17` | **5.3** | 534 | `deep` | Tahuna, Kep.sangihe, Sulut | No | - |
+| `2026-12-09 09:54:58` | **5.2** | 111 | `intermediate` | Malukutenggara | No | - |
+| `2026-12-08 16:27:39` | **2.6** | 14 | `shallow` | Lombok Barat | No | MMI 2 |
+| `2026-12-08 16:16:33` | **2.6** | 5 | `shallow` | Kendari | No | MMI 3 |
 | `2026-12-08 05:56:01` | **5.4** | 150 | `intermediate` | Malukubrtdaya | No | - |
 | `2026-12-08 04:06:51` | **3.7** | 11 | `shallow` | Pulau Panjang | No | MMI 3 |
 | `2026-12-08 01:03:46` | **5.3** | 10 | `shallow` | Pulaupanjang, NTB | No | MMI 3 |
 | `2026-12-07 14:51:13` | **4.5** | 7 | `shallow` | Ruteng, Manggarai | No | MMI 3 |
 | `2026-12-07 07:10:25` | **4.7** | 95 | `intermediate` | Pusat Gempa Berada Di 77 Km Selatan Bone Bolango | No | MMI 2 |
 | `2026-12-07 00:49:06` | **4.3** | 11 | `shallow` | Pulaunumfor | No | MMI 2 |
-| `2026-12-06 17:33:58` | **5.3** | 28 | `shallow` | Rotendao, NTT | No | - |
-| `2026-12-06 06:03:18` | **5.1** | 595 | `deep` | Bangkalan, Jatim | No | MMI 3 |
-| `2026-12-05 11:50:26` | **3.9** | 3 | `shallow` | Ruteng, Manggarai | No | MMI 2 |
-| `2026-12-04 10:07:59` | **4.4** | 25 | `shallow` | Seluma | No | MMI 3 |
